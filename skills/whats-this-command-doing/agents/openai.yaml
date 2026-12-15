@@ -1,6 +1,8 @@
 interface:
   display_name: "What’s This Command Doing? / 这条命令要干啥？"
   short_description: "Explain command actions and risks in plain language"
+  icon_small: "./assets/icon-small.png"
+  icon_large: "./assets/icon.png"
   default_prompt: "Use $whats-this-command-doing to explain this command approval request in my language."
 policy:
   allow_implicit_invocation: true

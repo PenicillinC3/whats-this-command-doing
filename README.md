@@ -1,5 +1,16 @@
 # What’s This Command Doing?
 
+<p align="center">
+  <img src="skills/whats-this-command-doing/assets/icon-small.png" alt="What’s This Command Doing? icon" width="160">
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-557C55.svg" alt="MIT License"></a>
+  <img src="https://img.shields.io/badge/Codex-supported-6A9BCC.svg" alt="Codex supported">
+  <img src="https://img.shields.io/badge/Claude_Code-supported-C46686.svg" alt="Claude Code supported">
+  <img src="https://img.shields.io/badge/multi--shell-support-788C5D.svg" alt="Multi-shell support">
+</p>
+
 [English](README.md) | [简体中文](README.zh-CN.md)
 
 What’s This Command Doing? is a Codex and Claude Code skill that explains command-line approval requests in the user's language. It covers Bash, Zsh, sh, Fish, PowerShell, Windows Command Prompt, and other terminal environments. It describes the requested action, purpose, approval scope, and material consequences without replacing the host's permission system.
