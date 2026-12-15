@@ -1,5 +1,16 @@
 # 这条命令要干啥？
 
+<p align="center">
+  <img src="skills/whats-this-command-doing/assets/icon-small.png" alt="“这条命令要干啥？”图标" width="160">
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/许可证-MIT-557C55.svg" alt="MIT 许可证"></a>
+  <img src="https://img.shields.io/badge/Codex-支持-6A9BCC.svg" alt="支持 Codex">
+  <img src="https://img.shields.io/badge/Claude_Code-支持-C46686.svg" alt="支持 Claude Code">
+  <img src="https://img.shields.io/badge/多种_shell-支持-788C5D.svg" alt="支持多种 Shell">
+</p>
+
 [English](README.md) | [简体中文](README.zh-CN.md)
 
 “这条命令要干啥？”是一个适用于 Codex 和 Claude Code 的 Skill，用通俗易懂的语言解释命令行批准请求。它覆盖 Bash、Zsh、sh、Fish、PowerShell、Windows 命令提示符（CMD）及其他终端环境，并根据用户当前使用的语言撰写说明。它帮助解释请求要执行什么、为什么执行、批准范围及重要后果，但不会取代宿主软件自身的权限控制。
